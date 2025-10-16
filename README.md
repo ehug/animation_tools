@@ -10,7 +10,10 @@ Author: Eric Hug
 * Open Maya.
 * Each tool has it's own start-up code. To run each tool, open Maya's Script Editor. In a Python tab, run the tool using the following python code:
 
+## Tools
+
 **Attribute Resetter:**
+* Resets selected objects to their default postion, rotation and/or scale values.
 
 ![Tool Preview](attr_resetter/attr_resetter_preview.jpg)
 ```python
@@ -21,6 +24,7 @@ view.start_up()
 ```
 
 **Keyframe Elevator:**
+* Moves selected keyframes in the graph editor up and down by a value the user specifies.
 
 ![Tool Preview](keyframe_elevator/keyframe_elevator_preview.jpg)
 ```python
@@ -31,6 +35,7 @@ view.start_up()
 ```
 
 **Timeline Scrubber:**
+* Allows the user to scrub back-and-forth in the timeline.
 
 ![Tool Preview](time_scrubber/time_scrubber_preview.jpg)
 ```python
@@ -131,8 +136,8 @@ cmds.hotkey(keyShortcut='Down',
 
 **Timeline Scrubber Hotkey Code:**
 Current Hotkeys:
-* ("Ctrl" + "Shift" + "Right Arrow") Moves current frame in timeline **backward**.
-* ("Ctrl" + "Shift" + "Left Arrow") Moves current frame in timeline **forward**.
+* ("Ctrl" + "Shift" + "Right Arrow") Moves current frame in timeline **forward**.
+* ("Ctrl" + "Shift" + "Left Arrow") Moves current frame in timeline **backward**.
 ```python
 from maya import cmds
 # # Time Scrub Forward
